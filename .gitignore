@@ -1,0 +1,26 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# Environment variables (contains API keys)
+code/.env
+
+# IDE config
+.idea/
+
+# ChromaDB vector store (regenerated from uploaded documents)
+code/storage/chroma_db/
+chroma_db/
+
+# Chat history (personal data)
+code/chat_history/
+
+# MD5 dedup records (regenerated on rebuild)
+code/storage/md5_text
