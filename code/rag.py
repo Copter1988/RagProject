@@ -26,6 +26,13 @@ import config_data as config
 dotenv.load_dotenv()
 os.environ["OPENAI_API_KEY"] = os.getenv("DASHSCOPE_API_KEY")
 os.environ["OPENAI_BASE_URL"] = os.getenv("DASHSCOPE_BASE_URL")
+api_key = os.getenv("DASHSCOPE_API_KEY")
+base_url = os.getenv("DASHSCOPE_BASE_URL")
+
+if not api_key:
+    raise ValueError(
+        "未检测到 DASHSCOPE_API_KEY，请在 code/.env 文件中配置或设置系统环境变量"
+    )
 
 
 class RagService:

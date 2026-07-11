@@ -11,7 +11,7 @@ from file_history_store import get_history
 
 def render_qa(rag_service: RagService, session_config: dict, key_suffix: str = ""):
     """
-    渲染智能问答聊天页面
+    智能问答聊天页面
 
     功能:
     1. 展示历史聊天记录
@@ -25,7 +25,7 @@ def render_qa(rag_service: RagService, session_config: dict, key_suffix: str = "
         key_suffix: Streamlit 组件的唯一 key 后缀（避免多实例冲突）
     """
 
-    # ---- 步骤1: 渲染历史消息 ----
+    # ---- 步骤1: 历史消息 ----
     for message in st.session_state["message"]:
         with st.chat_message(message["role"]):
             st.write(message["content"])

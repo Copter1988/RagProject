@@ -34,7 +34,7 @@
 | **大语言模型** | 通义千问 Qwen-Plus | 阿里云 DashScope API |
 | **Embedding 模型** | text-embedding-v4 | 阿里云 DashScope 文本向量化 |
 | **向量数据库** | ChromaDB | 本地持久化向量存储 |
-| **Python** | 3.13 | 包管理工具：conda |
+| **Python** | 3.10 | 包管理工具：conda |
 
 ---
 
@@ -78,7 +78,7 @@ RagProject/
 
 ### 环境要求
 
-- Python >= 3.13
+- Python >= 3.10
 - [conda](https://docs.conda.io/) / [Miniconda](https://docs.anaconda.com/miniconda/)（包管理与环境管理工具）
 
 ### 1. 克隆项目
@@ -91,8 +91,8 @@ cd RagProject
 ### 2. 创建虚拟环境并安装依赖
 
 ```bash
-# 创建名为 ragproject 的 Python 3.13 虚拟环境
-conda create -n ragproject python=3.13 -y
+# 创建名为 ragproject 的 Python 3.10 虚拟环境
+conda create -n ragproject python=3.10 -y
 
 # 激活环境
 conda activate ragproject
