@@ -10,6 +10,7 @@ wheels/
 .venv
 
 # Environment variables (contains API keys)
+.env
 code/.env
 
 # IDE config
@@ -17,10 +18,12 @@ code/.env
 
 # ChromaDB vector store (regenerated from uploaded documents)
 code/storage/chroma_db/
-chroma_db/
 
-# Chat history (personal data)
-code/chat_history/
+# Chat history SQLite database (personal data)
+code/storage/chat_history.db
 
 # MD5 dedup records (regenerated on rebuild)
 code/storage/md5_text
+
+# Evaluation result files
+code/eval/eval_results_*.json

@@ -1,0 +1,82 @@
+[
+    {
+        "id": "Q001",
+        "question": "SW-800 智能传感器的防护等级和通信协议有哪些？",
+        "type": "技术研发类",
+        "expected_answer_contains": ["IP67", "RS485", "Modbus", "LoRa", "4-20mA"],
+        "expected_sources": ["01_技术文档_智能传感器SW-800规格书.txt"],
+        "difficulty": "easy"
+    },
+    {
+        "id": "Q002",
+        "question": "VMC-850 加工中心的气源压力和切削液浓度标准是多少？",
+        "type": "设备运维类",
+        "expected_answer_contains": ["0.5", "0.7", "MPa", "5%", "8%"],
+        "expected_sources": ["02_操作手册_CNC加工中心VMC-850日常维护指南.txt"],
+        "difficulty": "easy"
+    },
+    {
+        "id": "Q003",
+        "question": "MES 项目实施后在制品库存周转天数从多少降到多少？部署了哪些核心模块？",
+        "type": "项目管理类",
+        "expected_answer_contains": ["8.5", "5.2", "排产调度", "质量管理", "设备管理", "物料追溯"],
+        "expected_sources": ["03_项目总结_智能工厂MES系统实施项目.txt"],
+        "difficulty": "medium"
+    },
+    {
+        "id": "Q004",
+        "question": "质量管理体系中不合格品分为哪几个等级？A类不合格品应该怎么处理？",
+        "type": "质量标准类",
+        "expected_answer_contains": ["A类", "B类", "C类", "报废", "CAPA", "致命缺陷"],
+        "expected_sources": ["04_标准规范_质量管理体系ISO9001不合格品控制程序.txt"],
+        "difficulty": "medium"
+    },
+    {
+        "id": "Q005",
+        "question": "新员工进入车间必须佩戴哪些个人防护装备？动火作业有什么要求？",
+        "type": "人员培训类",
+        "expected_answer_contains": ["安全帽", "防砸安全鞋", "防护眼镜", "动火作业许可证", "灭火器", "监护人"],
+        "expected_sources": ["05_培训资料_新员工入职安全生产培训手册.txt"],
+        "difficulty": "medium"
+    },
+    {
+        "id": "Q006",
+        "question": "2024年Q3齿轮渗碳热处理硬度不达标的根本原因是什么？整改措施有哪些？",
+        "type": "问题诊断类",
+        "expected_answer_contains": ["碳势传感器", "零点漂移", "淬火油温", "85°C", "92°C", "热电偶", "20CrMnTiH"],
+        "expected_sources": ["06_会议纪要_2024年Q3质量评审会议纪要.txt"],
+        "difficulty": "hard"
+    },
+    {
+        "id": "Q007",
+        "question": "IR-600 工业机器人的重复定位精度和最大负载是多少？各轴的运动范围是怎样的？",
+        "type": "技术研发类",
+        "expected_answer_contains": ["±0.02mm", "6kg", "J1", "J2", "J6", "±170°", "±360°"],
+        "expected_sources": ["07_设计文档_IR-600工业机器人产品设计规格书.txt"],
+        "difficulty": "medium"
+    },
+    {
+        "id": "Q008",
+        "question": "G-200 齿轮的齿面接触疲劳寿命和齿根弯曲疲劳极限的测试结果是多少？",
+        "type": "技术研发类",
+        "expected_answer_contains": ["1×10⁷", "512", "MPa", "420", "接触疲劳", "弯曲疲劳"],
+        "expected_sources": ["08_测试报告_G-200齿轮耐久性测试验证报告.txt"],
+        "difficulty": "hard"
+    },
+    {
+        "id": "Q009",
+        "question": "齿轮渗碳热处理的强渗阶段和扩散阶段的碳势分别设置为多少？回火温度是多少？",
+        "type": "生产工艺类",
+        "expected_answer_contains": ["1.15%", "0.85%", "920°C", "180°C", "淬火油温", "60", "80"],
+        "expected_sources": ["09_工艺文件_齿轮渗碳热处理工艺规程.txt"],
+        "difficulty": "medium"
+    },
+    {
+        "id": "Q010",
+        "question": "数控机床主轴无法启动的排查步骤是什么？主轴定位不准导致换刀碰撞该怎么处理？",
+        "type": "问题诊断类",
+        "expected_answer_contains": ["启动信号线", "变频器", "急停回路", "编码器", "Z相脉冲", "电池", "BR-2/3AGCT4A"],
+        "expected_sources": ["10_故障处理_数控机床常见故障诊断与维修手册.txt"],
+        "difficulty": "hard"
+    }
+]
